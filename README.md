@@ -12,3 +12,4 @@
 - Excel (.xlsx) for student data
 - Code node (JavaScript, written with AI assistance) to calculate percentage, grade and result
 - Gmail node to send result emails
+  # Thanks for visiting!
